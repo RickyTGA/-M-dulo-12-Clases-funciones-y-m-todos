@@ -1,0 +1,4 @@
+TuNombre,25,desayuno
+Companero1,22,almuerzo
+Companero2,23,cena
+Companero3,21,desayuno
